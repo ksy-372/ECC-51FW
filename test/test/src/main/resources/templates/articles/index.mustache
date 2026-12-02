@@ -17,11 +17,19 @@
         {{#articleList}}
             <tr>
                 <th>{{id}}</th>
-                <td>{{title}}</td>
+                <td><a href="/articles/{{id}}">{{title}}</a></td>
                 <td>{{content}}</td>
             </tr>
         {{/articleList}}
         </tbody>
     </table>
+    <a href="/articles/new">New Article</a>
+    {{#msg}}
+        <div class="alert alert-primary alert-dismissible">
+    {{msg}}
+        <button type="button" class="btn-close" data-bs-dismiss="alert"
+                aria-label="Close"></button>
+        </div>
+    {{/msg}}
 </body>
 </html>
